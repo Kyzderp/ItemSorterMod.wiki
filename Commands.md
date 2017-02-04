@@ -4,7 +4,7 @@ Commands are used to adjust the list of items to grab from containers when press
 This simply shows your current item list. 
 
 #####/grab &lt;item[,item2[,item3]]&gt;
-This allows you to specify a list of items by numeric ID or name ID (generally the regular name of the item but with _ instead of spaces).
+This allows you to specify a list of items by numeric ID or name ID (generally the regular name of the item but with _ instead of spaces). Example: /grab beacon,35:3,sand will grab beacons, light blue wool, and both normal and red sand from chests.
 
 #####/grab held
 This sets your item list to a single item without regard to data values, the item you are holding in your hand.
