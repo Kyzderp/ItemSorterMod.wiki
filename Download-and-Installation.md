@@ -16,5 +16,6 @@ Make sure that your LiteLoader matches the version the ItemSorter you're downloa
 Once you have LiteLoader, the rest is easy. Simply download the ItemSorter mod from the below link and drag it into the "mods" folder under the .minecraft folder.
 
 #### Download Links
-* [Minecraft 1.10.2] [v1.5.2](https://github.com/Kyzderp/ItemSorterMod/releases/tag/v1.5.2)
-* [Minecraft 1.11.2] [v1.6.2](https://github.com/Kyzderp/ItemSorterMod/releases/tag/v1.6.2)
+* [Minecraft 1.10.2] [v1.5.3](https://github.com/Kyzderp/ItemSorterMod/releases/tag/v1.5.3)
+* [Minecraft 1.11.2] [v1.6.3](https://github.com/Kyzderp/ItemSorterMod/releases/tag/v1.6.3)
+* [Minecraft 1.12.2] [v1.7.0](https://github.com/Kyzderp/ItemSorterMod/releases/tag/v1.7.0)
